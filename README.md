@@ -5,4 +5,5 @@ I built this project using React, JavaScript and CSS to calculate monthly loan p
 ## How to Run
 
 npm install
+
 npm run dev
